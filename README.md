@@ -13,6 +13,9 @@
 - [PORTABILITY.md](PORTABILITY.md)：能力清单、任务账本、成果/经验索引、证据契约、自动化候选设计和集中更新方法。
 - [checker-core.mjs](checker-core.mjs)：检查器可复用纯函数及全部 88 项合成测试，从现有 HTML 提取，无第三方依赖。
 
+- [AUDIT.md](AUDIT.md) / [audit-core.mjs](audit-core.mjs)：只读事件审计候选，18 项合成回归；不安装 Hooks，不自动拦截。
+- [CHANGELOG.md](CHANGELOG.md)：公开版本记录、验收边界及更新回退约定。
+
 ## 给接手 AI 的部署入口
 
 如果用户向你提供本仓库链接并明确要求接入或部署，请按以下步骤在目标项目执行，而不是只总结本文，也不要默认从零重建系统。仅查看链接不构成修改授权。
